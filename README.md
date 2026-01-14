@@ -1,16 +1,47 @@
-# React + Vite
+📦 Add to Cart – ReactJS Application
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+This is a simple ReactJS e-commerce application that fetches products from the Fake Store API and allows users to add products to a cart using a modal interface.
 
-Currently, two official plugins are available:
+🚀 Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+-Fetches product data from Fake Store API
 
-## React Compiler
+-Displays products with:
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+-Image
 
-## Expanding the ESLint configuration
+-Title
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+-Price
+
+-wishlist
+
+🛒 Add to Cart button
+
+-Prevents duplicate cart items
+
+-Shows alert: "Item already added to the cart"
+
+-Cart item count displayed in the Navbar
+
+-Cart Modal to view added products
+
+-Remove items from the cart
+
+-Responsive layout for desktop & mobile
+
+-Clean and readable React component structure
+
+-Uses normal CSS for styling
+
+🛠️ Tech Stack
+
+ReactJS
+
+JavaScript (ES6)
+
+HTML5
+
+CSS3
+
+Fake Store API
